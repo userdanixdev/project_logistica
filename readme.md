@@ -185,4 +185,5 @@ Este projeto demonstra, de forma integrada, a aplicação prática dos conceitos
 
 - 📧 Email: [f.daniel.m@gmail.com](mailto:f.daniel.m@gmail.com)  
 - 💼 LinkedIn: [www.linkedin.com/in/danixdev](https://www.linkedin.com/in/danixdev)  
-- 📁 Trabalhos: [wwww.danixdev.blogspot.com/2026/01/projeto-de-banco-de-dados-para.html](https://danixdev.blogspot.com/2026/01/estruturacao-de-banco-de-dados-para.html)
+- 📁 Trabalhos: [hwww.danixdev.blogspot.com/2026/01/normalizacao-de-dados-na-area-de.html](https://danixdev.blogspot.com/2026/01/normalizacao-de-dados-na-area-de.html)
+
