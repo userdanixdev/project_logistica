@@ -62,8 +62,8 @@ Foram utilizadas:
 - **Jupyter Notebook**
 - **Git / GitHub**
 - **Pandas**
-- **dbdesigner**
-- **brmodeler**
+- **Dbdesigner**
+- **Brmodeler**
 - **DB Browser**
 
 ---
@@ -114,12 +114,14 @@ project_logistica/
 
 As regras de exclusão foram definidas com base na dependência entre as entidades:
 
-- **CASCADE** foi aplicado quando a entidade dependente não possui significado sem sua entidade principal  
+- **CASCADE** foi aplicado quando a entidade dependente não possui significado sem sua entidade principal:
+
   - Pedido → ItemPedido  
   - Pedido → Entrega  
   - Cliente → Endereço  
 
-- **RESTRICT** foi utilizado para proteger dados históricos e de cadastro base  
+- **RESTRICT** foi utilizado para proteger dados históricos e de cadastro base:
+  
   - Produto → ItemPedido  
   - Cliente → Pedido  
   - Motorista → Entrega  
@@ -129,7 +131,7 @@ Além disso, o ORM SQLAlchemy foi configurado com `cascade="all, delete-orphan"`
 
 ---
 
-## ▶️ Criação do Banco de Dados
+## Criação do Banco de Dados:
 
 Para criar o banco de dados e gerar as tabelas, execute:
 
@@ -147,9 +149,11 @@ O diretório notebooks contém arquivos Jupyter utilizados para:
 - Validar relacionamentos
 - O notebook **transform_data_silver** faz parte do código produtivo, sendo utilizado para transformar os dados brutos em um formato adequado às regras de integridade e relacionamento para o banco de dados relacional.
 
-##  🥇 Camada Gold:
+## 🥇 Camada Gold:
 
-A camada Gold representa o nível final de dados do projeto, contendo informações tratadas, consolidadas e prontas para consumo analítico. Nesta camada, os dados já passaram por todas as etapas do processo de ETL, garantindo integridade referencial entre as tabelas, padronização de tipos e formatos. Dados limpos, consistentes e relacionamentos resolvidos entre entidades do negócio. Os dados da camada Gold são utilizados diretamente para consultas SQL, análises exploratórias, relatórios e dashboards.
+A camada Gold representa o nível final de dados do projeto, contendo informações tratadas, consolidadas e prontas para consumo analítico.
+Nesta camada, os dados já passaram por todas as etapas do processo de ETL, garantindo integridade referencial entre as tabelas, padronização de tipos e formatos.
+Dados limpos, consistentes e relacionamentos resolvidos entre entidades do negócio. Os dados da camada Gold são utilizados diretamente para consultas SQL, análises exploratórias, relatórios e dashboards.
 
 ## 🎯 Objetivo da Camada Gold:
 
@@ -161,7 +165,9 @@ O principal objetivo da camada Gold é fornecer uma base confiável para respond
 - Produtos mais vendidos
 
 
+```
 Todas essas informações são obtidas a partir de consultas SQL sobre dados já normalizados, sem necessidade de novos tratamentos.
+```
 
 ## 📚 Considerações Finais:
 
