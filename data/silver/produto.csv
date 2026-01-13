@@ -1,0 +1,15 @@
+id_produto,nome,preco_unitario,id_categoria
+1,Monitor,1200,1
+2,Impressora,5400,1
+3,Monitor,3600,1
+4,Monitor,2400,1
+5,Notebook,3500,1
+6,Mouse Gamer,320,1
+7,Teclado Mecânico,450,1
+8,Mouse Gamer,640,1
+9,Impressora,1800,1
+10,Impressora,3600,1
+11,Mouse Gamer,960,1
+12,Notebook,10500,1
+13,Teclado Mecânico,900,1
+14,Notebook,7000,1

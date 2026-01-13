@@ -1,0 +1,5 @@
+id_endereco,id_cliente,logradouro,numero,cidade,estado
+1,1,Rua B,120,Campinas,SP
+2,2,Rua A,963,Sao Paulo,SP
+3,3,Rua das Flores,88,Belo Horizonte,MG
+4,4,Av Central,45,Rio de Janeiro,RJ

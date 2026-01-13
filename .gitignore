@@ -1,0 +1,8 @@
+.db_logistic_project/
+ambiente_virtual.txt
+project_logistica.txt
+db_logistic.db
+database_logistic.db
+db_logistic_bronze
+*/__pycache__
+__pycache__
