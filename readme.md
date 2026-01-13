@@ -25,18 +25,19 @@ O desenvolvimento do projeto seguiu as seguintes etapas:
 
 O Modelo Entidade-Relacionamento foi elaborado com base na notação de **Peter Chen** identificando entidades, atributos e relacionamentos de acordo com os requisitos do domínio logístico.
 
-O diagrama conceitual encontra-se disponível em:
+> O diagrama conceitual encontra-se disponível em:
 
-src/docs/model_concept_peter_chen_der.png
+![img](src/docs/model_concept_peter_chen_der.png)
 
 ---
 
 ### Modelo Lógico:
 
 O modelo lógico foi construído segundo a abordagem relacional proposta por **James Martin**, realizando a transformação das entidades em tabelas, definição de chaves primárias e estrangeiras e normalização dos dados.
-O diagrama lógico está disponível em:
 
-src/docs/model_logic_james_martin.png
+> O diagrama lógico está disponível em:
+
+![img](src/docs/model_logic_james_martin.png)
 
 ---
 
@@ -121,7 +122,7 @@ As regras de exclusão foram definidas com base na dependência entre as entidad
   - Cliente → Endereço  
 
 - **RESTRICT** foi utilizado para proteger dados históricos e de cadastro base:
-  
+
   - Produto → ItemPedido  
   - Cliente → Pedido  
   - Motorista → Entrega  
@@ -152,7 +153,9 @@ O diretório notebooks contém arquivos Jupyter utilizados para:
 ## 🥇 Camada Gold:
 
 A camada Gold representa o nível final de dados do projeto, contendo informações tratadas, consolidadas e prontas para consumo analítico.
+
 Nesta camada, os dados já passaram por todas as etapas do processo de ETL, garantindo integridade referencial entre as tabelas, padronização de tipos e formatos.
+
 Dados limpos, consistentes e relacionamentos resolvidos entre entidades do negócio. Os dados da camada Gold são utilizados diretamente para consultas SQL, análises exploratórias, relatórios e dashboards.
 
 ## 🎯 Objetivo da Camada Gold:
